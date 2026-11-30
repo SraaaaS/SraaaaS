@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17142E,50:493477,100:9B72CF&height=200&section=header&text=Sara%M.&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20%7C%20ENGINEERING%20%7C%20DEVELOPMENT&descSize=16&descAlignY=60&descColor=E3D5FF" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17142E,50:493477,100:9B72CF&height=200&section=header&text=Sara%20M.&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20%7C%20ENGINEERING%20%7C%20DEVELOPMENT&descSize=16&descAlignY=60&descColor=E3D5FF" width="100%" />
 
 ### Bridging statistical thinking, data engineering & software development.
 
